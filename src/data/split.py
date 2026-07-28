@@ -15,7 +15,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-from sklearn.model_selection import train_test_split
+from sklearn.model_selection import train_test_split, StratifiedGroupKFold
 
 
 def patient_level_split(
@@ -68,7 +68,7 @@ def patient_level_split(
         .copy()
         .reset_index(drop=True)
     )
-
+   
     return train_df, test_df
 
 

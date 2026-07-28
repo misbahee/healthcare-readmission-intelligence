@@ -5,6 +5,7 @@ raw_data:
 processed_data:
     train_data: "../data/processed/train.csv"
     test_data : "../data/processed/test.csv"
+    train_groups: "../data/processed/train_groups.csv"
 
 features_data:
     train_data: "../data/features/train_features.csv"
