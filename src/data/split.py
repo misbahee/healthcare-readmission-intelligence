@@ -17,12 +17,14 @@ import pandas as pd
 
 from sklearn.model_selection import train_test_split, StratifiedGroupKFold
 
+from configs.constants import SPLIT_SEED
+
 
 def patient_level_split(
     df: pd.DataFrame,
     patient_column: str = "patient_nbr",
     test_size: float = 0.2,
-    random_state: int = 42,
+    random_state: int = SPLIT_SEED,
 ):
     """
     Split a dataframe by unique patients rather than encounters.
@@ -38,7 +40,7 @@ def patient_level_split(
     test_size : float, default=0.2
         Fraction of patients allocated to the test set.
 
-    random_state : int, default=42
+    random_state : int, default=SPLIT_SEED (42)
         Random seed for reproducibility.
 
     Returns
