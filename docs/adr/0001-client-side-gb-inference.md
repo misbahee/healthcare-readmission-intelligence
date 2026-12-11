@@ -1,0 +1,3 @@
+# Client-Side Gradient Boosting Inference for the Live Demo
+
+While Random Forest (`tuned_rf_pipeline.joblib`, 24 MB) is the kept model in the research leaderboard for highest F1 (`0.2757`), the interactive web demo exports the tuned Gradient Boosting pipeline (`tuned_gb_pipeline.joblib`, 500 KB) and its `ColumnTransformer` to static JSON for 100% client-side TypeScript inference. Shipping a 24 MB Random Forest to the browser would degrade page load, and hosting a Python backend solely for `.joblib` inference adds operational cost and cold-start latency—whereas Gradient Boosting is compact enough for static CDN delivery and achieves the highest ROC-AUC (`0.6622`), making it the strongest risk ranker.

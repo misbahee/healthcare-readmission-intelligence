@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  --bg-page: light-dark(#f8fafc, #000000);
+  --bg-surface: light-dark(#ffffff, #0a0a0c);
+  --bg-surface-alt: light-dark(#f1f5f9, #141418);
+  --bg-header: light-dark(rgba(248, 250, 252, 0.85), rgba(0, 0, 0, 0.88));
+
+  --text-primary: light-dark(#0f172a, #ffffff);
+  --text-secondary: light-dark(#475569, #a1a1aa);
+  --text-muted: light-dark(#64748b, #71717a);
+
+  --border-subtle: light-dark(#e2e8f0, #27272a);
+  --border-strong: light-dark(#cbd5e1, #3f3f46);
+
+  --accent: light-dark(#0284c7, #38bdf8);
+  --accent-soft: light-dark(rgba(2, 132, 199, 0.1), rgba(56, 189, 248, 0.14));
+  --accent-text: light-dark(#0369a1, #7dd3fc);
+
+  --amber: light-dark(#d97706, #fbbf24);
+  --amber-soft: light-dark(rgba(217, 119, 6, 0.1), rgba(251, 191, 36, 0.12));
+
+  --rose: light-dark(#e11d48, #fb7185);
+  --rose-soft: light-dark(rgba(225, 29, 72, 0.1), rgba(251, 113, 133, 0.12));
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  accent-color: var(--accent);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

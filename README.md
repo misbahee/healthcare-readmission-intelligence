@@ -3,9 +3,14 @@
 Predicting **30-day hospital readmission** for diabetic patients from the
 *Diabetes 130-US Hospitals (1999–2008)* dataset.
 
+**Live Portfolio Showcase:** [readmission.centagon.in](https://readmission.centagon.in)
+(React + TypeScript + Vite + Tailwind CSS, deployed on Vercel with zero-backend
+client-side Gradient Boosting inference).
+
 The project runs end to end as a sequence of notebooks: dataset understanding →
 cleaning → EDA → feature engineering → baselines → four tuned ensembles →
-leaderboard → conclusion.
+leaderboard → conclusion — and exports static model, evaluation, and notebook
+artifacts to power the web showcase.
 
 ---
 
@@ -114,13 +119,20 @@ healthcare-readmission-intelligence/
 ├── scripts/
 │   ├── preprocessor.py         # get_preprocessor() — the shared ColumnTransformer
 │   ├── evaluate.py             # evaluate_classifier() — fit + metrics in one call
+│   ├── export_web_artifacts.py # exports gb_model.json, evaluation.json, notebooks.json + PNGs
 │   ├── train.py                # (empty — reserved)
 │   └── predict.py              # (empty — reserved)
-└── src/data/
-    ├── cleaning.py             # placeholder→NaN, missing summary, binary target
-    ├── diagnosis.py            # ICD-9 → disease category
-    ├── specialty.py            # medical specialty → clinical group
-    └── split.py                # patient-level split + leakage check
+├── src/data/
+│   ├── cleaning.py             # placeholder→NaN, missing summary, binary target
+│   ├── diagnosis.py            # ICD-9 → disease category
+│   ├── specialty.py            # medical specialty → clinical group
+│   └── split.py                # patient-level split + leakage check
+├── web/                        # React + TypeScript + Vite portfolio & live screening demo
+│   ├── public/data/            # exported static JSON artifacts and notebook charts
+│   ├── src/                    # interactive demo, ROC/leaderboard, notebook explorer
+│   └── vercel.json             # Vercel Vite build configuration
+├── GLOSSARY.md                 # canonical domain terms (Patient, Encounter, Risk Score)
+└── docs/adr/                   # architecture decision records
 ```
 
 ---
