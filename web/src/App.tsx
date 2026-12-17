@@ -109,7 +109,7 @@ export function App() {
       >
         <div className="mx-auto max-w-6xl px-5 sm:px-8 flex flex-wrap items-center justify-between gap-2">
           <span>Healthcare Readmission Intelligence · Diabetes 130-US Hospitals (1999–2008)</span>
-          <span className="font-mono">readmission.centagon.in · Zero-Backend Static Build</span>
+          <span className="font-mono">readmission.themisbah.xyz · Zero-Backend Static Build</span>
         </div>
       </footer>
     </div>

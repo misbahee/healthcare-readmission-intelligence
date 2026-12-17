@@ -3,7 +3,7 @@
 Predicting **30-day hospital readmission** for diabetic patients from the
 *Diabetes 130-US Hospitals (1999–2008)* dataset.
 
-**Live Portfolio Showcase:** [readmission.centagon.in](https://readmission.centagon.in)
+**Live Portfolio Showcase:** [readmission.themisbah.xyz](https://readmission.themisbah.xyz)
 (React + TypeScript + Vite + Tailwind CSS, deployed on Vercel with zero-backend
 client-side Gradient Boosting inference).
 
